@@ -84,4 +84,8 @@ I'm building projects to strengthen my practical experience in AI/ML and Generat
 
 ## 🌐 Connect With Me
 
-[![
+- 💼 LinkedIn: [Ujjwal Gupta](https://linkedin.com/in/ujjwal-gupta2027)
+- 📧 Email: [ujjwalgupta0781@gmail.com](mailto:ujjwalgupta0781@gmail.com)
+- 🐙 GitHub: [ujjwal-2024](https://github.com/ujjwal-2024)
+
+I'm open to AI/ML internships, GenAI opportunities, collaborations and interesting projects.
